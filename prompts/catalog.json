@@ -214,6 +214,17 @@
       "tags": ["performance", "web", "core-web-vitals", "audit", "full-stack"],
       "author": "Sujay (@Sujay__Raj)",
       "source": "https://x.com/Sujay__Raj/status/2125929910485365018"
+    },
+    {
+      "id": "delete-dead-code-and-feature-flags",
+      "title": "Delete Dead Code and Stale Feature Flags",
+      "description": "Once per codebase, when unused exports, dead files and permanent feature flags have piled up — delete every unimported export, component and file plus always-on/always-off flag paths, verify with tests, and report how many lines went away.",
+      "phase": "existing",
+      "purpose": "maintenance",
+      "one_time": true,
+      "tags": ["dead-code", "feature-flags", "cleanup", "tech-debt", "agents"],
+      "author": "Mohak Bajaj (@MohakBajaj5)",
+      "source": "https://x.com/MohakBajaj5/status/2127684819790508133"
     }
   ]
 }
