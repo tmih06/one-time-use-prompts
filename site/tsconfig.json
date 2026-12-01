@@ -7,7 +7,7 @@
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "lib": ["DOM", "DOM.Iterable", "ES2022"],
-    "types": ["astro/client"],
+    "types": ["astro/client", "bun"],
     "isolatedModules": true,
     "resolveJsonModule": true,
     "skipLibCheck": true,
