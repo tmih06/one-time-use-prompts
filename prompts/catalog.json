@@ -225,6 +225,17 @@
       "tags": ["dead-code", "feature-flags", "cleanup", "tech-debt", "agents"],
       "author": "Mohak Bajaj (@MohakBajaj5)",
       "source": "https://x.com/MohakBajaj5/status/2127684819790508133"
+    },
+    {
+      "id": "prune-package-dependencies",
+      "title": "Prune Package Dependencies",
+      "description": "Once per project, when package.json has accumulated unused, duplicate, or unnecessarily heavy dependencies — clean them up and compare bundle size and install time before and after.",
+      "phase": "existing",
+      "purpose": "maintenance",
+      "one_time": true,
+      "tags": ["dependencies", "cleanup", "bundle-size", "performance"],
+      "author": "Mohak Bajaj (@MohakBajaj5)",
+      "source": "https://x.com/MohakBajaj5/status/2127468972174184631"
     }
   ]
 }
