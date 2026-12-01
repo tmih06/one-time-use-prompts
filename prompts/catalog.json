@@ -225,6 +225,17 @@
       "tags": ["dead-code", "feature-flags", "cleanup", "tech-debt", "agents"],
       "author": "Mohak Bajaj (@MohakBajaj5)",
       "source": "https://x.com/MohakBajaj5/status/2127684819790508133"
+    },
+    {
+      "id": "optimize-api-database-queries",
+      "title": "Optimize API Database Queries and Indexes",
+      "description": "Once per backend, when API endpoints are slow — trace every database query across API routes to find missing indexes, N+1 queries and full table scans, then add the right indexes to speed them up.",
+      "phase": "existing",
+      "purpose": "operations",
+      "one_time": true,
+      "tags": ["database", "performance", "indexes", "api", "queries"],
+      "author": "Pontus Abrahamsson (@pontusab)",
+      "source": "https://x.com/pontusab/status/2127465377127178293"
     }
   ]
 }
