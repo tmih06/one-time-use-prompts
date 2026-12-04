@@ -247,6 +247,17 @@
       "tags": ["database", "performance", "indexes", "api", "queries"],
       "author": "Pontus Abrahamsson (@pontusab)",
       "source": "https://x.com/pontusab/status/2127465377127178293"
+    },
+    {
+      "id": "audit-product-experience",
+      "title": "Audit Overall Product Experience",
+      "description": "Once per product, when features work in happy-path demos but the whole experience needs a craft pass — audit responsiveness, motion, navigation, error tolerance, visual stability, copy, product judgment, and system-to-UI leaks against 57 concrete concepts.",
+      "phase": "existing",
+      "purpose": "polish",
+      "one_time": true,
+      "tags": ["product", "ux", "polish", "audit", "frontend"],
+      "author": "Chen Cheng (@chenchengpro)",
+      "source": "https://x.com/chenchengpro/status/2128692083011789077"
     }
   ]
 }
