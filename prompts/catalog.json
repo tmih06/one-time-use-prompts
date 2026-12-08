@@ -258,6 +258,17 @@
       "tags": ["product", "ux", "polish", "audit", "frontend"],
       "author": "Chen Cheng (@chenchengpro)",
       "source": "https://x.com/chenchengpro/status/2128692083011789077"
+    },
+    {
+      "id": "audit-codebase-for-agent-mistakes",
+      "title": "Audit Codebase to Prevent Agent Mistakes",
+      "description": "Once per repository (or periodically as it evolves), when coding agents keep making avoidable mistakes — audit architecture, static analysis, testing, formal verification, runtime correctness, feedback loops, agent instructions, and past failures to produce a prioritized hardening roadmap.",
+      "phase": "existing",
+      "purpose": "quality",
+      "one_time": true,
+      "tags": ["agents", "quality", "audit", "static-analysis", "verification"],
+      "author": "Layton Gott (@Layton_Gott)",
+      "source": "https://x.com/Layton_Gott/status/2130120800783266017"
     }
   ]
 }
