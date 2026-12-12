@@ -269,6 +269,17 @@
       "tags": ["agents", "quality", "audit", "static-analysis", "verification"],
       "author": "Layton Gott (@Layton_Gott)",
       "source": "https://x.com/Layton_Gott/status/2130120800783266017"
+    },
+    {
+      "id": "audit-agent-facing-text-and-docs",
+      "title": "Audit Agent-Facing Text and Docs",
+      "description": "Once per repository, when agent instructions and docs have grown into costly prose — replace enforceable rules with code, lints, tests, and CI, prune dead or duplicated text, and empirically test what context deserves to remain.",
+      "phase": "existing",
+      "purpose": "documentation",
+      "one_time": true,
+      "tags": ["agents", "documentation", "context", "linting", "audit"],
+      "author": "Vox (@Voxyz_ai)",
+      "source": "https://x.com/Voxyz_ai/status/2131373441362067825"
     }
   ]
 }
