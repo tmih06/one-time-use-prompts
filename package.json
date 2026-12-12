@@ -25,5 +25,8 @@
     "typescript": "^7.0.2",
     "vite-plus": "^1.7.0",
     "wrangler": "^4.171.0"
+  },
+  "overrides": {
+    "css-what": "8.1.0"
   }
 }
