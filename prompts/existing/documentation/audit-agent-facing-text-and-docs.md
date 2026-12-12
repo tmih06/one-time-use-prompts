@@ -53,7 +53,7 @@ Write a single markdown document named `agent-facing-text-audit.md` at the repos
 ## Guardrails
 
 - Before starting, commit all work, including untracked plans, and switch to a fresh branch.
-- You may modify repository files within that branch, including adding enforcement checks and deleting obsolete prose; do not modify files outside the repository.
+- You may modify only files inside the current repository checkout, including adding enforcement checks and deleting obsolete prose within that branch.
 - Steps 1 and 2 delete files for real, including docs that only explain how a feature works; do not treat documentation as sacred when code and tests own the behavior.
 - Trip each new lint or CI check once on purpose and watch it go red before deleting the prose rule it replaces.
 - Do not add replacement prose for a rule that can be mechanically enforced; encode it as a type, lint, AST rule, test, or CI check.
