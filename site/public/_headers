@@ -4,4 +4,5 @@
 # Markdown twins of the HTML pages (the "View as Markdown" links): fetchable by tools and agents, but
 # not indexed as duplicates. They are not Disallowed in robots.txt, so crawlers can read this header.
 /*.md
+  Content-Type: text/markdown; charset=utf-8
   X-Robots-Tag: noindex
