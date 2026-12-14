@@ -280,6 +280,17 @@
       "tags": ["agents", "documentation", "context", "linting", "audit"],
       "author": "Vox (@Voxyz_ai)",
       "source": "https://x.com/Voxyz_ai/status/2131373441362067825"
+    },
+    {
+      "id": "fix-vibecoded-project",
+      "title": "Fix Any Vibecoded Project",
+      "description": "Once per existing project, when iterative AI-assisted work has layered on complexity — reconstruct the real intent from raw prompt history, question every big decision, ruthlessly simplify the artifact, and prove the result works.",
+      "phase": "existing",
+      "purpose": "maintenance",
+      "one_time": true,
+      "tags": ["agents", "simplification", "refactoring", "intent", "verification"],
+      "author": "gabriel (@gabriel1)",
+      "source": "https://x.com/gabriel1/status/2130749150522114306"
     }
   ]
 }
