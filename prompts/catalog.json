@@ -291,6 +291,17 @@
       "tags": ["agents", "simplification", "refactoring", "intent", "verification"],
       "author": "gabriel (@gabriel1)",
       "source": "https://x.com/gabriel1/status/2130749150522114306"
+    },
+    {
+      "id": "fix-ai-ui-mistakes",
+      "title": "Fix Recurring AI-Generated UI Mistakes",
+      "description": "Once per app, when AI-generated UI carries recurring mistakes — audit and fix text, density, layout, behavior, consistency, and redesign process against a concrete binding checklist.",
+      "phase": "existing",
+      "purpose": "polish",
+      "one_time": true,
+      "tags": ["ui", "design", "frontend", "audit", "polish"],
+      "author": "grant (@gwevans6)",
+      "source": "https://x.com/gwevans6/status/2135441238375489556"
     }
   ]
 }
