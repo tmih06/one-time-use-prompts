@@ -138,8 +138,9 @@ change:
   matches the final layout; one filled primary button per view; no nested
   modals; tabs and filters persisted in the URL.
 - Reuse existing components across sibling pages; one strong visual anchor per
-  page; logos over words; monospace only for literal machine text; straight-line
-  charts with isolated points shown.
+  page; logos over words; monospace only for literal machine text and the
+  existing button and badge themes; straight-line charts with isolated points
+  shown.
 - For a large redesign, draw about 3 structurally different options in the
   design tool and wait for a choice before coding; study Mobbin or an
   alternative; critique and delete more before showing; clean up obsolete
